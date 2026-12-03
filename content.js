@@ -5,7 +5,7 @@ const portfolio = {
   initials: "CXN",
   title: "Python 开发与数据采集",
   summary: "用代码把开放数据变成可理解的信息。我专注网页采集、数据清洗与自动化流程。",
-  status: "持续充电中",
+  status: "持续提升中",
   location: "黑龙江 · 哈尔滨",
   email: "kaiyang@example.com",
   github: "https://github.com/kaiyang-teacher",
